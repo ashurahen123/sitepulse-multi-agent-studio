@@ -45,7 +45,7 @@ flowchart LR
 
 ### Run Locally
 ```bash
-git clone https://github.com/ashura13008808179/sitepulse-multi-agent-studio.git
+git clone https://github.com/ashurahen123/sitepulse-multi-agent-studio.git
 cd sitepulse-multi-agent-studio
 python app.py
 # Open http://127.0.0.1:8090
