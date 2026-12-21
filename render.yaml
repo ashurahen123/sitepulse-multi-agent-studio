@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: sitepulse-multi-agent-studio
+    runtime: python
+    buildCommand: ""
+    startCommand: "python app.py"
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHONIOENCODING
+        value: utf-8

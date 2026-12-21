@@ -1,0 +1,2 @@
+# Zero external runtime dependencies — runs purely on Python 3.9+ Standard Library.
+# Optional: set GEMINI_API_KEY or OPENAI_API_KEY env vars for live LLM copy synthesis.
