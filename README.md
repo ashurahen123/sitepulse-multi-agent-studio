@@ -8,6 +8,8 @@ Built for the **Zyrelyx Global AI Hackathon** (*Autonomous Agents · Multi-Agent
 [![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://www.python.org/)
 [![Zero Dependencies](https://img.shields.io/badge/Runtime%20Dependencies-Zero%20(Stdlib)-brightgreen.svg)](#architecture)
 
+![SitePulse Live 4-Agent Studio & 6-Gate Self-Verification](./docs/studio_demo.png)
+
 ---
 
 ## 🎯 The Problem
