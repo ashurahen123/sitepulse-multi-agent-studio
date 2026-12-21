@@ -1,3 +1,15 @@
+---
+title: SitePulse Multi-Agent Studio
+emoji: ⚡
+colorFrom: blue
+colorTo: green
+sdk: docker
+app_port: 7860
+pinned: false
+license: mit
+short_description: Autonomous 4-agent SaaS for SMB web audit and redesign
+---
+
 # ⚡ SitePulse Multi-Agent Studio
 
 > **Autonomous 4-Agent SaaS Workflow** that audits live small-business websites in real time, synthesizes zero-bloat mobile-first redesigns, self-verifies across 6 production gates, and mounts instant interactive sandboxes + data-backed client proposals.

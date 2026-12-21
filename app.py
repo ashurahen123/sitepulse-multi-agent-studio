@@ -32,7 +32,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from typing import Any, Dict, List, Optional
 
 HOST = "0.0.0.0"
-PORT = int(os.environ.get("PORT", "8090"))
+PORT = int(os.environ.get("PORT", "7860"))
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36"
 
 JOBS: Dict[str, Dict[str, Any]] = {}
